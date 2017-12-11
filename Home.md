@@ -10,6 +10,7 @@
 ![Schematic](https://github.com/sergeygarnov/Rocksmith-Custom-Realtone-Cable/blob/master/fritzing.png)
 And run sketch!
 ### 5. Replace EEPROM chips in usb guitar link with new one or solder [directly to cm108](https://github.com/fluffyanvil/Rocksmith-Diy-Realtone-Cable/blob/master/IMG_0008-e1416384149439-800x500.png)!
+![Schematic](https://github.com/fluffyanvil/Rocksmith-Diy-Realtone-Cable/blob/master/IMG_0008-e1416384149439-800x500.png)
 ### 6. ?????????
 ### 7. PROFIT!
 
