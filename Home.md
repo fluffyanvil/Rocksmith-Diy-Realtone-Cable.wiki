@@ -18,5 +18,7 @@ And run sketch!
 
 # Enjoy your own Rocksmith Custom Cable!
 
+#Beware that your sound card has eeprom onboard
+![EEPROM ONBOARD](https://github.com/fluffyanvil/Rocksmith-Diy-Realtone-Cable/blob/master/8e1683%5B1%5D.jpg)
 
 
